@@ -1,0 +1,10 @@
+[package]
+name = "tauri-repro-new-files-not-picked-up"
+version = "0.1.0"
+edition = "2024"
+
+[build-dependencies]
+tauri-build = "=2.5.5"
+
+[dependencies]
+tauri = "=2.10.2"

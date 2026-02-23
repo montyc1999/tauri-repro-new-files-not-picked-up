@@ -1,0 +1,10 @@
+{
+  "productName": "tauri-repro",
+  "version": "0.1.0",
+  "identifier": "com.example.tauri-repro",
+  "bundle": {
+    "resources": {
+      "my_source_files/": "my_target_files/"
+    }
+  }
+}
